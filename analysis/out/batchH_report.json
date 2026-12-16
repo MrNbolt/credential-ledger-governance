@@ -1,0 +1,13 @@
+{
+  "runs": 33,
+  "all_consistent": false,
+  "HNET_hybrid_vs_pbft_latency": {
+    "diff_s": 0.0034501155217487867,
+    "ci_rel": [
+      -0.020449889201567727,
+      0.02615611057988903
+    ],
+    "p": 0.6902256803533553,
+    "within_5pct": true
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "description": "BatchG GH governance-heavy N=10 bodies=12 hybrid C N=10",
+  "family": "GH",
+  "mechanism": "hybrid",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 240,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0,
+    "epoch_blocks": 10,
+    "min_standing": 20,
+    "initial_standing": 50,
+    "rotation_share": 1,
+    "recovery": true,
+    "t_stall": 60,
+    "dump_chain": true,
+    "voter_groups": {
+      "students": 6,
+      "employers": 4,
+      "regulator": 2
+    },
+    "gov_script": {
+      "settle_s": 30,
+      "actions": [
+        {
+          "at": 4,
+          "action": "SUSPEND_SELF",
+          "target": "$outsider[0]",
+          "signer": "$target",
+          "label": "a"
+        },
+        {
+          "at": 6,
+          "action": "REINSTATE",
+          "target": "$label:a",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1"
+          ]
+        },
+        {
+          "at": 8,
+          "action": "REINSTATE",
+          "target": "$label:a",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3"
+          ]
+        },
+        {
+          "at": 10,
+          "action": "DEACCREDIT",
+          "target": "$outsider[1]",
+          "signer": "voter-regulator-1",
+          "label": "b"
+        },
+        {
+          "at": 12,
+          "action": "ACCREDIT",
+          "target": "$label:b",
+          "signer": "voter-students-1"
+        },
+        {
+          "at": 14,
+          "action": "ACCREDIT",
+          "target": "$label:b",
+          "signer": "voter-regulator-1"
+        },
+        {
+          "at": 16,
+          "action": "DEACCREDIT",
+          "target": "$committee[0]",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1"
+          ],
+          "label": "c"
+        },
+        {
+          "at": 18,
+          "action": "DEACCREDIT",
+          "target": "$label:c",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3"
+          ]
+        },
+        {
+          "at": 20,
+          "action": "VOTE",
+          "voters": [
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3",
+            "voter-employers-4",
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-students-1",
+            "voter-students-2",
+            "voter-students-3",
+            "voter-students-4",
+            "voter-students-5",
+            "voter-students-6"
+          ],
+          "candidates": [
+            "node-01",
+            "node-02",
+            "node-03",
+            "node-04",
+            "node-05",
+            "node-06",
+            "node-07",
+            "node-08",
+            "node-09",
+            "node-10"
+          ]
+        },
+        {
+          "at": 22,
+          "action": "SUCCESSOR",
+          "target": "INST-01",
+          "successor": "INST-02",
+          "signer": "voter-regulator-1"
+        },
+        {
+          "at": 24,
+          "action": "REVOKE",
+          "cred_id": "CRED-1-000003",
+          "issuer": "INST-02",
+          "key_seed": "dataset-1",
+          "reason": "error_corrected"
+        },
+        {
+          "at": 26,
+          "action": "SUSPEND_SELF",
+          "target": "$outsider[0]",
+          "signer": "$target",
+          "label": "d"
+        },
+        {
+          "at": 28,
+          "action": "REINSTATE",
+          "target": "$label:d",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3"
+          ]
+        },
+        {
+          "at": 30,
+          "action": "ACCREDIT",
+          "target": "$label:c",
+          "signer": "voter-regulator-1"
+        },
+        {
+          "at": 32,
+          "action": "VOTE",
+          "voters": [
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3",
+            "voter-employers-4",
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-students-1",
+            "voter-students-2",
+            "voter-students-3",
+            "voter-students-4",
+            "voter-students-5",
+            "voter-students-6"
+          ],
+          "candidates": [
+            "node-01",
+            "node-02",
+            "node-03",
+            "node-04",
+            "node-05",
+            "node-06",
+            "node-07",
+            "node-08",
+            "node-09",
+            "node-10"
+          ]
+        },
+        {
+          "at": 34,
+          "action": "WITHDRAW",
+          "target": "$outsider[1]",
+          "signer": "$target",
+          "label": "e"
+        },
+        {
+          "at": 36,
+          "action": "ACCREDIT",
+          "target": "$label:e",
+          "signer": "voter-regulator-1"
+        },
+        {
+          "at": 38,
+          "action": "SUSPEND_SELF",
+          "target": "$outsider[0]",
+          "signer": "$target",
+          "label": "f"
+        },
+        {
+          "at": 40,
+          "action": "REINSTATE",
+          "target": "$label:f",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3"
+          ]
+        },
+        {
+          "at": 42,
+          "action": "DEACCREDIT",
+          "target": "$outsider[2]",
+          "signer": "voter-regulator-1",
+          "label": "g"
+        },
+        {
+          "at": 44,
+          "action": "ACCREDIT",
+          "target": "$label:g",
+          "signer": "voter-regulator-1"
+        },
+        {
+          "at": 46,
+          "action": "VOTE",
+          "voters": [
+            "voter-employers-1",
+            "voter-employers-2",
+            "voter-employers-3",
+            "voter-employers-4",
+            "voter-regulator-1",
+            "voter-regulator-2",
+            "voter-students-1",
+            "voter-students-2",
+            "voter-students-3",
+            "voter-students-4",
+            "voter-students-5",
+            "voter-students-6"
+          ],
+          "candidates": [
+            "node-01",
+            "node-02",
+            "node-03",
+            "node-04",
+            "node-05",
+            "node-06",
+            "node-07",
+            "node-08",
+            "node-09",
+            "node-10"
+          ]
+        }
+      ]
+    }
+  },
+  "variant": "C"
+}

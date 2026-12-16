@@ -1,0 +1,147 @@
+{
+  "name": "batchG_ext_governance_reps4to10",
+  "order_seed": 20261204,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 10
+    }
+  ]
+}

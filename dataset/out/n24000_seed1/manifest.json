@@ -1,0 +1,25 @@
+{
+  "generator_version": "1.0",
+  "n_submissions": 24000,
+  "seed": 1,
+  "institutions": 20,
+  "category_counts": {
+    "valid_revoke": 1920,
+    "invalid_bad_signature": 480,
+    "invalid_unknown_issuer": 480,
+    "invalid_forged_issuer": 480,
+    "invalid_duplicate_tx": 480,
+    "invalid_conflicting_issue": 480,
+    "invalid_revoke_unknown": 240,
+    "invalid_unauthorized_revoke": 240,
+    "valid_issue": 19200
+  },
+  "n_queries": 5280,
+  "synthetic": true,
+  "sha256": {
+    "registry.json": "8af63332b4ad42ae49dd4cf032c59b8aeec15d83512374ea4353928543222e2a",
+    "documents.jsonl": "1bdf84a9617ed5cfb21159f60d49739cc54dcd9d58c5e31abb0a416411d020f3",
+    "workload.jsonl": "74e3395aba20cfcca59e27a39fee26ccb9b702cb4809daa0203690386d3bedc7",
+    "queries.jsonl": "156541c5217fe4e77e6620b191dd308b273004297fc6837c46aad9a19d4224d0"
+  }
+}

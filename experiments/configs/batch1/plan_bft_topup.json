@@ -1,0 +1,40 @@
+{
+  "name": "batch1_bft_topup",
+  "order_seed": 20261128,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/P1_pbft_20n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_20n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_20n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_20n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r200.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r200.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r200.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r200.json",
+      "rep": 5
+    }
+  ],
+  "note": "D10 (approved 2026-11-23 22:19): top-up to 5 repetitions for the close hybrid-vs-PBFT comparisons (N=20 light load; N=10 at 200 tx/s). Same code as batch1_bft_v2 (commit 3abf876); run before the orphan fix is installed."
+}

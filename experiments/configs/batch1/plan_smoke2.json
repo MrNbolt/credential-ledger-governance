@@ -1,0 +1,19 @@
+{
+  "name": "smoke_hybrid",
+  "order_seed": 2,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/SMOKE_hybrid_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_crash_hybrid_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_partition_poa_10n_v2.json",
+      "rep": 1
+    }
+  ]
+}

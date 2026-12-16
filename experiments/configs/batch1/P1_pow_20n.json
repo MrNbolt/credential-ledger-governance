@@ -1,0 +1,24 @@
+{
+  "description": "Batch1 P1 pow N=20 rate=10",
+  "family": "P1",
+  "mechanism": "pow",
+  "nodes": 20,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 60,
+  "drain_timeout": 240,
+  "timeout": 900,
+  "params": {
+    "target_block_time": 2.0,
+    "retarget_interval": 10,
+    "max_adjust": 4.0,
+    "finality_k": 6,
+    "block_reward": 50,
+    "nonce_batch": 2000,
+    "initial_expected_hashes": 14600000
+  }
+}

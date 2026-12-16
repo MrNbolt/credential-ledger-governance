@@ -1,0 +1,11 @@
+{
+ "validator": "1EdTech Digital Credentials Public Validator, Open Badges 3.0 Verifier (OB30Inspector), https://vc.1ed.tech, open-source code: github.com/1EdTech/digital-credentials-public-validator (cloned at f70f568 for reference)",
+ "submitted": "2026-12-15, via file upload in a web browser; SHA-256 of each uploaded file checked in the page before submission",
+ "reports": [
+  {"input": "B_without_status.json", "sha256": "245025a8ba757a8cb630cee23d48153c49bd71700b6831edfa6883d13b59b916",
+   "generated": "2026-12-15T06:09:05", "summary": {"outcome": "VALID", "totalRun": 15, "fatals": 0, "errors": 0, "warnings": 0, "exceptions": 0, "notRun": 0}},
+  {"input": "A_with_status.json", "sha256": "eee1237dc154c78912cb9dc8710d188293fea5bb2fb66619210d6a159a9e84e1",
+   "summary": {"outcome": "EXCEPTION", "totalRun": 13, "fatals": 0, "errors": 0, "warnings": 0, "exceptions": 1, "notRun": 0},
+   "exception": "The supplied resource reference https://ledger.example/status/INST-01/revocation is not readable"}
+ ]
+}

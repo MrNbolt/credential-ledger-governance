@@ -1,0 +1,199 @@
+{
+  "name": "batch2",
+  "order_seed": 20261124,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_pos.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_pos.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_pos.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pos.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pos.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pos.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_dpos.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_dpos.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_dpos.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_dpos.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_dpos.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_dpos.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_poa.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_poa.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_poa.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_poa.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_poa.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_poa.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_pbft.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_pbft.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_pbft.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pbft.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pbft.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pbft.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_hybrid.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_hybrid.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B1_doublesign_hybrid.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_hybrid.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_hybrid.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_hybrid.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_A0.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_A0.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_A0.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_S0.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_S0.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_S0.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_S30.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_S30.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_dpos_S30.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_A1.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_A1.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_A1.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_S1.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_S1.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_S1.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_S2.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_S2.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch2/B3_takeover_hybrid_S2.json",
+      "rep": 3
+    }
+  ]
+}

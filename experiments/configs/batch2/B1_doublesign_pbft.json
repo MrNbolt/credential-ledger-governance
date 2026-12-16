@@ -1,0 +1,22 @@
+{
+  "description": "Batch2 B1 pbft N=10",
+  "family": "B1",
+  "mechanism": "pbft",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 90,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0,
+    "byzantine": {
+      "node-05": "double_sign"
+    }
+  }
+}

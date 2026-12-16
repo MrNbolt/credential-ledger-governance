@@ -1,0 +1,26 @@
+{
+ "@context": [
+  "https://www.w3.org/ns/credentials/v2"
+ ],
+ "id": "https://ledger.example/status/INST-01/revocation",
+ "type": [
+  "VerifiableCredential",
+  "BitstringStatusListCredential"
+ ],
+ "credentialSubject": {
+  "id": "https://ledger.example/status/INST-01/revocation#list",
+  "type": "BitstringStatusList",
+  "encodedList": "uH4sIAAAAAAAAA-3BIQEAAAACIIP_NzvDAjQAAAAAAAAAAAAAAAAAAADA2wC5foOwAEAAAA",
+  "statusPurpose": "revocation"
+ },
+ "issuer": "https://ledger.example/issuers/INST-01",
+ "validFrom": "2026-12-15T00:00:00Z",
+ "proof": {
+  "type": "DataIntegrityProof",
+  "created": "2026-12-15T06:10:33Z",
+  "verificationMethod": "https://ledger.example/issuers/INST-01#key-1",
+  "cryptosuite": "eddsa-rdfc-2022",
+  "proofPurpose": "assertionMethod",
+  "proofValue": "zFNjFWyGfWgnFhie5s6vwUZpSxgfYb6mtHadzwibz5fwnUdXGGg5Lbz15dHUCf5x54Mq9GqU6bx181BoaVFSq9eu"
+ }
+}

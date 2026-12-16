@@ -1,0 +1,18 @@
+{
+  "description": "BatchH 1.0 CPU per node, poa, P2 200 tx/s N=10",
+  "family": "HCPU",
+  "mechanism": "poa",
+  "nodes": 10,
+  "dataset": "dataset/out/n1000_seed1",
+  "rate": 200,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 1.0,
+  "warmup": 10,
+  "drain_timeout": 240,
+  "timeout": 900,
+  "params": {
+    "period": 2.0
+  }
+}

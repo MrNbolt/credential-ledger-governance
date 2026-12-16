@@ -1,0 +1,80 @@
+{
+  "name": "batch1_fp_v3",
+  "order_seed": 20261127,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/FP_pow_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pow_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pow_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pos_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pos_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pos_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_dpos_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_dpos_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_dpos_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_poa_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_poa_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_poa_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pbft_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pbft_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pbft_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_hybrid_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_hybrid_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_hybrid_10n.json",
+      "rep": 3
+    }
+  ],
+  "note": "Rerun of the FP partition family after the orphan catch-up fix (Chain.missing_ancestor, EXPERIMENT_LOG D-006), approved by the researcher 2026-11-23 22:17 (decision: option a). Supersedes batch1_fp_v2."
+}

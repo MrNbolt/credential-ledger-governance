@@ -1,0 +1,127 @@
+{
+  "name": "batchS_capacity",
+  "order_seed": 20261129,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchS/S_pos_10n_r150.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_pos_10n_r150.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_pos_10n_r300.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_pos_10n_r300.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_pos_10n_r600.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_pos_10n_r600.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_dpos_10n_r150.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_dpos_10n_r150.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_dpos_10n_r300.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_dpos_10n_r300.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_dpos_10n_r600.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_dpos_10n_r600.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_poa_10n_r150.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_poa_10n_r150.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_poa_10n_r300.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_poa_10n_r300.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_poa_10n_r600.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_poa_10n_r600.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_pbft_10n_r150.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_pbft_10n_r150.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_pbft_10n_r300.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_pbft_10n_r300.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_pbft_10n_r600.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_pbft_10n_r600.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_hybridC_10n_r150.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_hybridC_10n_r150.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_hybridC_10n_r300.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_hybridC_10n_r300.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchS/S_hybridC_10n_r600.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchS/S_hybridC_10n_r600.json",
+      "rep": 2
+    }
+  ]
+}

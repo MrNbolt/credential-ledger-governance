@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+results/
+local_runs/
+node_modules/
+# capacity datasets: regenerate with  python -m dataset.generate --n 6000|12000|24000 --seed 1
+dataset/out/n6000_seed1/*.jsonl
+dataset/out/n12000_seed1/*.jsonl
+dataset/out/n24000_seed1/*.jsonl

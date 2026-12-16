@@ -1,0 +1,11 @@
+{
+  "name": "batchH_smoke_v2",
+  "order_seed": 1,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchH/HNET_hybridC_10n.json",
+      "rep": 1
+    }
+  ]
+}

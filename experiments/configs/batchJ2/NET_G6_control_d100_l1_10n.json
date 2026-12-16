@@ -1,0 +1,29 @@
+{
+  "description": "BatchG G6 control N=10 hybrid C N=10, delay 100 ms one-way, loss 1%",
+  "family": "G6",
+  "mechanism": "hybrid",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 240,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0,
+    "epoch_blocks": 10,
+    "min_standing": 20,
+    "initial_standing": 50,
+    "rotation_share": 1,
+    "recovery": true,
+    "t_stall": 60,
+    "dump_chain": true,
+    "net_delay_ms": 100,
+    "net_loss": 0.01
+  },
+  "variant": "C"
+}

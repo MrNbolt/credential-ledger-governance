@@ -1,0 +1,19 @@
+{
+  "description": "pbft, P1 N=10 (Batch R control, same code as Batch H)",
+  "family": "RP1",
+  "mechanism": "pbft",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 240,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0
+  }
+}

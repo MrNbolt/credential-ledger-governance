@@ -1,0 +1,19 @@
+{
+  "name": "batchJ2_smoke",
+  "order_seed": 1,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_12b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l1_10n.json",
+      "rep": 1
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "batchG_smoke",
+  "order_seed": 1,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 1
+    }
+  ]
+}

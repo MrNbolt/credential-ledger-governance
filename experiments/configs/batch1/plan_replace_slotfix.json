@@ -1,0 +1,24 @@
+{
+  "name": "replace_slotfix",
+  "order_seed": 20261129,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/P1_dpos_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FC_pos_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_dpos.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch2/B2_unauthorized_pos.json",
+      "rep": 2
+    }
+  ],
+  "note": "Replacement runs for the 4 runs that contained the SlotClock early-wake duplicate (EXPERIMENT_LOG D-007), approved 2026-11-23 22:45. Originals excluded from analysis: 20261123-130117_dpos_10n_500tx_r1, 20261123-140243_pos_4n_500tx_r1, 20261123-163317_dpos_10n_500tx_r1, 20261123-163844_pos_10n_500tx_r2."
+}

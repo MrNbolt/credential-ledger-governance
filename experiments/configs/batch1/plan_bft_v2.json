@@ -1,0 +1,176 @@
+{
+  "name": "batch1_bft_v2",
+  "order_seed": 20261126,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/P1_pbft_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_4n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_4n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_20n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_20n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P1_pbft_20n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r20.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r20.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r20.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r80.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r80.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r80.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r200.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r200.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P2_pbft_10n_r200.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FC_pbft_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FC_pbft_4n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FC_pbft_4n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_4n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_4n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_20n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_20n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P1_hybrid_20n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r20.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r20.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r20.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r80.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r80.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r80.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r200.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r200.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/P2_hybrid_10n_r200.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FC_hybrid_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FC_hybrid_4n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FC_hybrid_4n.json",
+      "rep": 3
+    }
+  ],
+  "note": "Rerun of PBFT and hybrid P1/P2/FC after the view-change timer fix (mechanisms/pbft.py was_pending, EXPERIMENT_LOG D-005). The batch1 PBFT/hybrid runs contain one spurious start-up view change per run."
+}

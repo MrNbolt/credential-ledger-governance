@@ -1,0 +1,60 @@
+{
+ "catchup_idle_test": {
+  "before_fix": {
+   "run_dir": "/mnt/attach/outputs/phd/local_runs/catchup/20261124-165615_catchup_4n",
+   "code_dir": "/mnt/attach/outputs/phd",
+   "A_idle_catchup": false,
+   "B_no_lag_after_next_block": false,
+   "C_same_final_block": true
+  },
+  "after_fix": {
+   "run_dir": "/mnt/attach/outputs/phd/local_runs/catchup/20261124-165716_catchup_4n",
+   "code_dir": "/mnt/attach/outputs/phd",
+   "A_idle_catchup": true,
+   "B_no_lag_after_next_block": true,
+   "C_same_final_block": true
+  }
+ },
+ "load_comparison_hybrid_10n_10txs": [
+  {
+   "code": "before fix",
+   "run": "20261124-170532_LOCAL_hybrid_10n",
+   "valid_final": 440,
+   "valid_expected": 440,
+   "median_final_s": 1.0533721446990967,
+   "p95_final_s": 2.01483154296875,
+   "bytes_per_final_tx": 42343.18409090909,
+   "consistent": true
+  },
+  {
+   "code": "before fix",
+   "run": "20261124-170730_LOCAL_hybrid_10n",
+   "valid_final": 440,
+   "valid_expected": 440,
+   "median_final_s": 1.0683852434158325,
+   "p95_final_s": 2.012789011001587,
+   "bytes_per_final_tx": 42343.18409090909,
+   "consistent": true
+  },
+  {
+   "code": "after fix",
+   "run": "20261124-170631_LOCAL_hybrid_10n",
+   "valid_final": 440,
+   "valid_expected": 440,
+   "median_final_s": 1.0601800680160522,
+   "p95_final_s": 2.002258062362671,
+   "bytes_per_final_tx": 42345.03636363636,
+   "consistent": true
+  },
+  {
+   "code": "after fix",
+   "run": "20261124-170829_LOCAL_hybrid_10n",
+   "valid_final": 440,
+   "valid_expected": 440,
+   "median_final_s": 1.0499638319015503,
+   "p95_final_s": 2.009903907775879,
+   "bytes_per_final_tx": 42344.979545454546,
+   "consistent": true
+  }
+ ]
+}

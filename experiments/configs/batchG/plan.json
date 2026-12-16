@@ -1,0 +1,79 @@
+{
+  "name": "batchG_governance",
+  "order_seed": 20261126,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchG/G1_accredit_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchG/G2_deaccredit_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchG/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchG/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchG/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchG/G6_control_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchG/G6_control_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchG/G6_control_hybridC_10n.json",
+      "rep": 3
+    }
+  ]
+}

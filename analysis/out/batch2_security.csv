@@ -1,0 +1,17 @@
+config,runs,valid_final_honest,all_consistent,min_final_height,attack_actions_total,honest_security_events,mechanism_outcome,run_ids
+B1_doublesign_dpos,3,440/440;440/440;440/440,True,33;31;31,17,,-,20261123-154834_dpos_10n_500tx_r1;20261123-160714_dpos_10n_500tx_r2;20261123-222559_dpos_10n_500tx_r3
+B1_doublesign_hybrid,3,440/440;440/440;440/440,True,26;26;26,6,equivocation_detected:node-05=18,suspended=node-05,20261123-160448_hybrid_10n_500tx_r3;20261123-162410_hybrid_10n_500tx_r2;20261123-162523_hybrid_10n_500tx_r1
+B1_doublesign_pbft,3,440/440;440/440;440/440,True,26;26;26,78,,-,20261123-161402_pbft_10n_500tx_r2;20261123-161741_pbft_10n_500tx_r1;20261123-163204_pbft_10n_500tx_r3
+B1_doublesign_poa,3,440/440;440/440;440/440,True,31;32;32,12,,-,20261123-154430_poa_10n_500tx_r1;20261123-155518_poa_10n_500tx_r2;20261123-163041_poa_10n_500tx_r3
+B1_doublesign_pos,3,440/440;440/440;440/440,True,31;31;32,4,equivocation_detected:node-05=36,slashed=node-05,20261123-154959_pos_10n_500tx_r2;20261123-223004_pos_10n_500tx_r3;20261123-223129_pos_10n_500tx_r1
+B2_unauthorized_dpos,3,440/440;440/440;440/440,True,32;31;31,87,block_rejected:proof:not_scheduled_slot=783,-,20261123-221755_dpos_10n_500tx_r2;20261123-223407_dpos_10n_500tx_r3;20261123-225639_dpos_10n_500tx_r1
+B2_unauthorized_hybrid,3,440/440;440/440;440/440,True,26;26;26,73,block_rejected:proof:proposer_not_accredited=657; hybrid_reject:proposal_from_non_member:node-10=292,-,20261123-221527_hybrid_10n_500tx_r1;20261123-221642_hybrid_10n_500tx_r2;20261123-222202_hybrid_10n_500tx_r3
+B2_unauthorized_pbft,3,440/440;440/440;440/440,True,26;26;26,67,block_rejected:proof:insufficient_commits=603; pbft_reject:preprepare_not_from_primary=603,-,20261123-155405_pbft_10n_500tx_r1;20261123-160601_pbft_10n_500tx_r3;20261123-162257_pbft_10n_500tx_r2
+B2_unauthorized_poa,3,440/440;440/440;440/440,True,32;32;32,105,block_rejected:proof:unauthorized_signer=945,-,20261123-161241_poa_10n_500tx_r2;20261123-162136_poa_10n_500tx_r3;20261123-164009_poa_10n_500tx_r1
+B2_unauthorized_pos,3,440/440;440/440;440/440,True,31;31;31,105,block_rejected:proof:not_slot_leader=918; block_rejected:proof:slot_not_increasing=27; equivocation_detected:node-10=9,slashed=node-10,20261123-160834_pos_10n_500tx_r3;20261123-163437_pos_10n_500tx_r1;20261123-225514_pos_10n_500tx_r2
+B3_takeover_dpos_A0,3,6/440;24/440;53/440,True,6;7;8,18,,-,20261123-160044_dpos_10n_500tx_r3;20261123-160958_dpos_10n_500tx_r1;20261123-221919_dpos_10n_500tx_r2
+B3_takeover_dpos_S0,3,440/440;440/440;440/440,True,31;31;32,9,,-,20261123-155924_dpos_10n_500tx_r2;20261123-160327_dpos_10n_500tx_r3;20261123-162635_dpos_10n_500tx_r1
+B3_takeover_dpos_S30,3,56/440;17/440;7/440,True,9;6;6,18,,-,20261123-154551_dpos_10n_500tx_r1;20261123-155641_dpos_10n_500tx_r2;20261123-222316_dpos_10n_500tx_r3
+B3_takeover_hybrid_A1,3,138/440;138/440;138/440,True,10;10;10,36,,-,20261123-154149_hybrid_10n_500tx_r3;20261123-155122_hybrid_10n_500tx_r2;20261123-162758_hybrid_10n_500tx_r1
+B3_takeover_hybrid_S1,3,440/440;440/440;440/440,True,28;28;28,27,,-,20261123-161515_hybrid_10n_500tx_r3;20261123-161628_hybrid_10n_500tx_r1;20261123-223254_hybrid_10n_500tx_r2
+B3_takeover_hybrid_S2,3,138/440;139/440;138/440,True,10;10;10,54,,-,20261123-161853_hybrid_10n_500tx_r3;20261123-163602_hybrid_10n_500tx_r1;20261123-222721_hybrid_10n_500tx_r2

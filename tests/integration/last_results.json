@@ -1,0 +1,187 @@
+[
+  {
+    "scenario": "I1",
+    "name": "normal operation, N=10",
+    "seconds": 60,
+    "run_dir": "local_runs/integration/I1/20261124-033217_LOCAL_hybrid_10n",
+    "checks": [
+      {
+        "check": "consistent final prefix",
+        "ok": true
+      },
+      {
+        "check": "one final state hash on live honest nodes",
+        "ok": true
+      },
+      {
+        "check": "no invalid transaction final",
+        "ok": true
+      },
+      {
+        "check": "invalid submissions rejected (6 kinds)",
+        "ok": true
+      },
+      {
+        "check": "440/440 valid final",
+        "ok": true
+      },
+      {
+        "check": "queries correct",
+        "ok": true
+      },
+      {
+        "check": "audit matches on node-01",
+        "ok": true
+      }
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "I2",
+    "name": "boundary: smallest committee N=4, one node crashed 20 s and restarted",
+    "seconds": 58,
+    "run_dir": "local_runs/integration/I2/20261124-033318_LOCAL_hybrid_4n",
+    "checks": [
+      {
+        "check": "consistent final prefix",
+        "ok": true
+      },
+      {
+        "check": "one final state hash on live honest nodes",
+        "ok": true
+      },
+      {
+        "check": "no invalid transaction final",
+        "ok": true
+      },
+      {
+        "check": "invalid submissions rejected (6 kinds)",
+        "ok": true
+      },
+      {
+        "check": "440/440 valid final",
+        "ok": true
+      },
+      {
+        "check": "audit matches on node-01",
+        "ok": true
+      }
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "I3",
+    "name": "validator failure beyond f: 3 of 7 committee members crash permanently",
+    "seconds": 59,
+    "run_dir": "local_runs/integration/I3/20261124-033416_LOCAL_hybrid_10n",
+    "checks": [
+      {
+        "check": "consistent final prefix",
+        "ok": true
+      },
+      {
+        "check": "one final state hash on live honest nodes",
+        "ok": true
+      },
+      {
+        "check": "no invalid transaction final",
+        "ok": true
+      },
+      {
+        "check": "invalid submissions rejected (6 kinds)",
+        "ok": true
+      },
+      {
+        "check": "recovery certificate applied",
+        "ok": true
+      },
+      {
+        "check": "440/440 valid final on live nodes",
+        "ok": true
+      },
+      {
+        "check": "3 nodes recorded as crashed",
+        "ok": true
+      },
+      {
+        "check": "audit matches on node-01",
+        "ok": true
+      }
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "I4",
+    "name": "malicious: node-05 double-signs",
+    "seconds": 60,
+    "run_dir": "local_runs/integration/I4/20261124-033515_LOCAL_hybrid_10n",
+    "checks": [
+      {
+        "check": "consistent final prefix",
+        "ok": true
+      },
+      {
+        "check": "one final state hash on live honest nodes",
+        "ok": true
+      },
+      {
+        "check": "no invalid transaction final",
+        "ok": true
+      },
+      {
+        "check": "invalid submissions rejected (6 kinds)",
+        "ok": true
+      },
+      {
+        "check": "equivocation detected",
+        "ok": true
+      },
+      {
+        "check": "440/440 valid final",
+        "ok": true
+      },
+      {
+        "check": "audit matches on node-01",
+        "ok": true
+      }
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "I5",
+    "name": "malicious: non-accredited node-10 produces blocks",
+    "seconds": 61,
+    "run_dir": "local_runs/integration/I5/20261124-033622_LOCAL_hybrid_10n",
+    "checks": [
+      {
+        "check": "consistent final prefix",
+        "ok": true
+      },
+      {
+        "check": "one final state hash on live honest nodes",
+        "ok": true
+      },
+      {
+        "check": "no invalid transaction final",
+        "ok": true
+      },
+      {
+        "check": "invalid submissions rejected (6 kinds)",
+        "ok": true
+      },
+      {
+        "check": "unauthorised blocks rejected",
+        "ok": true
+      },
+      {
+        "check": "440/440 valid final",
+        "ok": true
+      },
+      {
+        "check": "audit matches on node-01",
+        "ok": true
+      }
+    ],
+    "passed": true
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "smoke_new_mechanisms",
+  "order_seed": 1,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/SMOKE_pos_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_dpos_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_poa_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_pbft_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_pow_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_crash_pbft_4n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/SMOKE_partition_poa_10n.json",
+      "rep": 1
+    }
+  ]
+}

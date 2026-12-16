@@ -1,0 +1,18 @@
+{
+  "description": "BatchS sustained 150 tx/s about 40 s, poa, N=10, blocks<=5000",
+  "family": "S",
+  "mechanism": "poa",
+  "nodes": 10,
+  "dataset": "dataset/out/n6000_seed1",
+  "rate": 150,
+  "seed": 1,
+  "max_block_txs": 5000,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 150,
+  "timeout": 900,
+  "params": {
+    "period": 2.0
+  }
+}

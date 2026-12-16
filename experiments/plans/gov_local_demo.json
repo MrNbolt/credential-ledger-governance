@@ -1,0 +1,17 @@
+{"committee_size": 7, "accredited_count": 9, "rotation_share": 1, "recovery": true, "t_stall": 60,
+ "dump_chain": true,
+ "gov_script": {"settle_s": 25, "actions": [
+   {"at": 5,  "action": "ACCREDIT", "target": "node-10", "signer": "voter-regulator-1"},
+   {"at": 6,  "action": "ACCREDIT", "target": "node-10", "signer": "voter-students-1"},
+   {"at": 7,  "action": "VOTE", "voters": ["voter-students-1","voter-students-2","voter-students-3","voter-employers-1","voter-employers-2","voter-regulator-1"],
+    "candidates": ["node-01","node-02","node-03","node-04","node-05","node-06","node-07","node-08","node-09","node-10"]},
+   {"at": 12, "action": "SUSPEND_SELF", "target": "$committee[1]", "signer": "$target", "label": "s"},
+   {"at": 20, "action": "REINSTATE", "target": "$label:s", "signer": "voter-regulator-1", "approvers": ["voter-regulator-1"]},
+   {"at": 22, "action": "REINSTATE", "target": "$label:s", "signer": "voter-regulator-1",
+    "approvers": ["voter-regulator-1","voter-employers-1","voter-employers-2"]},
+   {"at": 28, "action": "DEACCREDIT", "target": "$committee[0]", "signer": "voter-regulator-1", "label": "d"},
+   {"at": 30, "action": "DEACCREDIT", "target": "$committee[0]", "signer": "voter-regulator-1",
+    "approvers": ["voter-regulator-1","voter-employers-1","voter-employers-2"], "label": "d2"},
+   {"at": 34, "action": "WITHDRAW", "target": "$outsider[0]", "signer": "$target"},
+   {"at": 38, "action": "SUCCESSOR", "target": "INST-01", "successor": "INST-02", "signer": "voter-regulator-1"}
+ ]}}

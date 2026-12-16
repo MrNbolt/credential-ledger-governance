@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credential verification (research prototype)</title>
+<style>
+  :root { --ink:#1d2330; --muted:#5b6475; --line:#d9dde5; --bg:#f6f7f9; --accent:#2d4f8f;
+          --ok:#1f7a4d; --okbg:#e6f4ec; --bad:#b3261e; --badbg:#fbe9e7; --warn:#8a5a00; --warnbg:#fff4dc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:16px 24px; border-bottom:1px solid var(--line); background:#fff; }
+  header h1 { margin:0; font-size:19px; }
+  header p { margin:3px 0 0; color:var(--muted); font-size:13px; }
+  main { max-width:1180px; margin:0 auto; padding:18px; display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); }
+  section { background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px; min-width:0; }
+  .wide { grid-column:1 / -1; }
+  h2 { margin:0 0 4px; font-size:16px; }
+  h2 .n { display:inline-block; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:var(--accent); color:#fff; font-size:12px; margin-right:6px; }
+  .sub { color:var(--muted); font-size:12.5px; margin:0 0 6px; }
+  label { display:block; font-size:12px; color:var(--muted); margin-top:9px; }
+  input, select, textarea { width:100%; padding:7px 8px; border:1px solid var(--line); border-radius:5px; font:inherit; background:#fff; }
+  input[type=file] { padding:5px; }
+  textarea { min-height:110px; font:12px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  button, .btn { margin-top:10px; padding:7px 12px; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:5px; font:inherit; cursor:pointer; text-decoration:none; display:inline-block; }
+  button.secondary, .btn.secondary { background:#fff; color:var(--accent); }
+  button:disabled { opacity:.55; cursor:wait; }
+  details { margin-top:8px; } summary { cursor:pointer; color:var(--muted); font-size:12.5px; }
+  pre { background:#f3f4f7; border-radius:5px; padding:8px; font-size:11.5px; overflow:auto; max-height:240px; white-space:pre-wrap; word-break:break-all; margin:6px 0 0; }
+  .note { margin-top:10px; padding:9px 11px; border-radius:6px; background:#f3f5f9; font-size:13.5px; }
+  .note.ok { background:var(--okbg); color:var(--ok); } .note.bad { background:var(--badbg); color:var(--bad); }
+  .verdict { margin-top:12px; padding:14px 16px; border-radius:8px; font-size:18px; font-weight:650; }
+  .verdict small { display:block; font-size:13px; font-weight:400; margin-top:2px; }
+  .verdict.valid { background:var(--okbg); color:var(--ok); } .verdict.bad { background:var(--badbg); color:var(--bad); } .verdict.warn { background:var(--warnbg); color:var(--warn); }
+  dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:3px 12px; font-size:13px; margin:10px 0 0; }
+  dl.facts dt { color:var(--muted); } dl.facts dd { margin:0; word-break:break-all; }
+  .modes { display:flex; gap:14px; margin-top:6px; font-size:13.5px; } .modes label { display:flex; gap:5px; align-items:center; margin:0; color:var(--ink); font-size:13.5px; } .modes input { width:auto; }
+  /* network panel */
+  .nodes { display:grid; grid-template-columns:repeat(auto-fill,minmax(118px,1fr)); gap:8px; margin-top:8px; }
+  .node { border:1px solid var(--line); border-radius:7px; padding:8px 9px; font-size:12.5px; }
+  .node b { font-size:13.5px; white-space:nowrap; } .node .tag { margin:4px 0 0; } .node .st { display:flex; align-items:center; gap:5px; }
+  .dot { width:9px; height:9px; border-radius:50%; background:#9aa3b2; flex:none; }
+  .node.on .dot { background:#2a9d5c; } .node.off { background:var(--badbg); border-color:#efc2bd; } .node.off .dot { background:var(--bad); }
+  .node.cm { border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
+  .tag { display:inline-block; font-size:10.5px; padding:0 5px; border-radius:3px; background:#e8edf7; color:var(--accent); margin-left:3px; }
+  .meta { color:var(--muted); font-size:12.5px; margin-top:8px; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; margin-top:8px; }
+  th, td { text-align:left; padding:4px 6px; border-bottom:1px solid #eceef3; } th { color:var(--muted); font-weight:500; }
+  td.num { font-variant-numeric:tabular-nums; }
+  .fresh { animation:flash 1.2s ease-out; } @keyframes flash { from { background:#fff5c2; } to { background:transparent; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Educational credential verification</h1>
+  <p>Research prototype on the hybrid consensus network (Approach C). Synthetic institutions and students only. <span id="health">Checking nodes…</span></p>
+</header>
+<main>
+  <section class="wide">
+    <h2>Blockchain network <span class="tag" id="live">live</span></h2>
+    <p class="sub">Every node is a separate process (a Docker container in the demo set-up). Refreshed every 2 seconds from the nodes themselves.</p>
+    <div class="nodes" id="nodes"></div>
+    <div class="meta" id="netmeta"></div>
+    <table>
+      <thead><tr><th>Block</th><th>Proposed by</th><th>Transactions</th><th>Contents</th><th>Final</th><th>Age</th></tr></thead>
+      <tbody id="blocks"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">1</span>Regulator</h2>
+    <p class="sub">Registers institutions on the chain and issues verifier accounts.</p>
+    <label>Regulator token</label>
+    <input id="regTok" type="password" autocomplete="off">
+    <label>Institution name</label>
+    <input id="instName" placeholder="Synthetic College of Example">
+    <button id="bReg" onclick="registerInst()">Register institution on the chain</button>
+    <button class="secondary" onclick="newVerifier()">Create verifier token</button>
+    <div id="regRes"></div>
+    <details><summary>Technical reply</summary><pre id="regOut"></pre></details>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>Institution issues a credential</h2>
+    <p class="sub">Only a salted hash goes on the chain. The document stays with the institution and the student.</p>
+    <label>Institution token</label>
+    <input id="instTok" type="password" autocomplete="off">
+    <details><summary>Add a synthetic student (off-chain)</summary>
+      <input id="sName" placeholder="Full name" style="margin-top:6px">
+      <div class="row" style="margin-top:4px"><input id="sBirth" placeholder="Birth date 2003-04-17"><input id="sProg" placeholder="Programme"></div>
+      <button class="secondary" onclick="addStudent()">Add student</button>
+    </details>
+    <label>Student id</label>
+    <input id="cStudent" placeholder="STU-…">
+    <div class="row">
+      <div><label>Type</label><select id="cType"><option>degree</option><option>transcript</option><option>certificate</option><option>other</option></select></div>
+      <div><label>Award date</label><input id="cDate" placeholder="2026-07-01"></div>
+    </div>
+    <label>Title</label>
+    <input id="cTitle" placeholder="Bachelor of Science (Computer Science)">
+    <label>Grade</label>
+    <input id="cGrade" placeholder="First Class">
+    <label>Document file (PDF or image; optional, up to 8 MB)</label>
+    <input id="cFile" type="file">
+    <button id="bIssue" onclick="issue()">Issue credential</button>
+    <div id="issueRes"></div>
+    <details><summary>Revoke, or view the verification history</summary>
+      <label>Credential id</label>
+      <input id="rId" placeholder="CRED-…">
+      <select id="rReason" style="margin-top:4px"><option>error_corrected</option><option>misconduct</option><option>withdrawn_by_student</option><option>other</option></select>
+      <button id="bRevoke" onclick="revoke()">Revoke</button>
+      <button class="secondary" onclick="history()">Verification history</button>
+      <div id="revRes"></div>
+    </details>
+    <details><summary>Technical reply</summary><pre id="instOut"></pre></details>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>Verify a credential</h2>
+    <p class="sub">The gateway hashes what you upload; a blockchain node compares it with its own copy of the chain and answers.</p>
+    <label>Verifier token (optional)</label>
+    <input id="vTok" type="password" autocomplete="off">
+    <div class="modes">
+      <label><input type="radio" name="vmode" value="file" checked onchange="mode()"> Document + proof file</label>
+      <label><input type="radio" name="vmode" value="json" onchange="mode()"> Package (JSON)</label>
+    </div>
+    <div id="mFile">
+      <label>Document file</label><input id="vFile" type="file">
+      <label>Proof file (.proof.json)</label><input id="vProof" type="file" accept=".json,application/json">
+    </div>
+    <div id="mJson" hidden>
+      <label>Credential package (JSON)</label><textarea id="pkg"></textarea>
+    </div>
+    <button id="bVerify" onclick="verify()">Verify</button>
+    <div id="vRes"></div>
+    <details><summary>Technical reply</summary><pre id="vOut"></pre></details>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function show(id, o) { $(id).textContent = JSON.stringify(o, null, 1); }
+function note(id, ok, text) { const d = $(id); d.replaceChildren(el("div", "note " + (ok ? "ok" : "bad"), text)); return d.firstChild; }
+async function api(method, path, body, token) {
+  const h = {"Content-Type": "application/json"};
+  if (token) h["Authorization"] = "Bearer " + token;
+  let r;
+  try { r = await fetch(path, {method, headers: h, body: body ? JSON.stringify(body) : undefined}); }
+  catch (e) { return {status: 0, error: "gateway unreachable"}; }
+  let j; try { j = await r.json(); } catch (e) { j = {error: "no JSON reply"}; }
+  return {status: r.status, ...j};
+}
+async function busy(btn, fn) { const b = $(btn); b.disabled = true; try { return await fn(); } finally { b.disabled = false; } }
+function readFile(input, asText) {
+  return new Promise((res, rej) => {
+    const f = $(input).files[0]; if (!f) return res(null);
+    if (f.size > 8 * 1024 * 1024) return rej(new Error("file larger than 8 MB"));
+    const fr = new FileReader();
+    fr.onload = () => res({name: f.name, data: asText ? fr.result : String(fr.result).split(",")[1]});
+    fr.onerror = () => rej(fr.error);
+    asText ? fr.readAsText(f) : fr.readAsDataURL(f);
+  });
+}
+// tokens survive a page reload in this tab only
+for (const id of ["regTok", "instTok", "vTok", "cStudent"]) {
+  try { const v = sessionStorage.getItem(id); if (v) $(id).value = v; } catch (e) {}
+  $(id).addEventListener("change", () => { try { sessionStorage.setItem(id, $(id).value); } catch (e) {} });
+}
+
+/* ---------------- 1 regulator ---------------- */
+async function registerInst() {
+  await busy("bReg", async () => {
+    const t0 = performance.now();
+    const r = await api("POST", "/api/institutions", {name: $("instName").value}, $("regTok").value);
+    show("regOut", {...r, token: r.token ? "(shown below)" : undefined});
+    if (r.issuer_id) {
+      const n = note("regRes", true, `${r.name} registered as ${r.issuer_id} in block ${r.height} (final after ${((performance.now() - t0) / 1000).toFixed(1)} s). Its institution token: `);
+      n.appendChild(el("code", "", r.token));
+    } else note("regRes", false, r.error || "failed");
+  });
+}
+async function newVerifier() {
+  const r = await api("POST", "/api/verifiers", {label: "employer-demo"}, $("regTok").value);
+  show("regOut", {...r, token: r.token ? "(shown below)" : undefined});
+  if (r.token) { const n = note("regRes", true, "Verifier token: "); n.appendChild(el("code", "", r.token)); }
+  else note("regRes", false, r.error || "failed");
+}
+
+/* ---------------- 2 institution ---------------- */
+async function addStudent() {
+  const r = await api("POST", "/api/students", {full_name: $("sName").value, birth_date: $("sBirth").value, programme: $("sProg").value}, $("instTok").value);
+  show("instOut", r);
+  if (r.student_id) { $("cStudent").value = r.student_id; try { sessionStorage.setItem("cStudent", r.student_id); } catch (e) {} note("issueRes", true, `Student added off-chain as ${r.student_id}.`); }
+  else note("issueRes", false, r.error || "failed");
+}
+function downloadJson(obj, name) {
+  const a = el("a", "btn secondary", "Download proof file");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 1)], {type: "application/json"}));
+  a.download = name; return a;
+}
+async function issue() {
+  await busy("bIssue", async () => {
+    let file;
+    try { file = await readFile("cFile"); } catch (e) { note("issueRes", false, e.message); return; }
+    const body = {student_id: $("cStudent").value, ctype: $("cType").value, title: $("cTitle").value,
+                  award_date: $("cDate").value, grade: $("cGrade").value};
+    if (file) { body.file_name = file.name; body.file_b64 = file.data; }
+    note("issueRes", true, "Signing and submitting; waiting for the committee to finalise the block…");
+    const t0 = performance.now();
+    const r = await api("POST", file ? "/api/credentials/file" : "/api/credentials", body, $("instTok").value);
+    const secs = ((performance.now() - t0) / 1000).toFixed(1);
+    show("instOut", r);
+    if (!r.cred_id) { note("issueRes", false, r.error || "failed"); return; }
+    $("rId").value = r.cred_id; $("pkg").value = JSON.stringify(r.package, null, 1);
+    const n = note("issueRes", !!r.final, `${r.cred_id} ${r.final ? "is final" : "was submitted but is not final yet"} in block ${r.height} (${secs} s). ` +
+      (file ? `File “${r.file.name}” (${r.file.bytes} bytes) is bound to it by its SHA-256; the file itself is not on the chain.` : "The package for the student is in the verify panel (JSON)."));
+    n.appendChild(el("br"));
+    n.appendChild(downloadJson(r.package, `${r.cred_id}.proof.json`));
+  });
+}
+async function revoke() {
+  await busy("bRevoke", async () => {
+    const r = await api("POST", "/api/credentials/" + encodeURIComponent($("rId").value) + "/revoke", {reason: $("rReason").value}, $("instTok").value);
+    show("instOut", r);
+    r.revoke_tx ? note("revRes", true, `Revoked (${$("rReason").value}); final in block ${r.height}.`) : note("revRes", false, r.error || "failed");
+  });
+}
+async function history() {
+  const r = await api("GET", "/api/credentials/" + encodeURIComponent($("rId").value) + "/history", null, $("instTok").value);
+  show("instOut", r);
+  if (!r.verifications) { note("revRes", false, r.error || "failed"); return; }
+  const d = $("revRes"); d.replaceChildren();
+  const t = el("table"); t.appendChild(el("tr")).append(el("th", "", "When"), el("th", "", "Verifier"), el("th", "", "Result"));
+  for (const v of r.verifications) t.appendChild(el("tr")).append(el("td", "", new Date(v.ts * 1000).toLocaleTimeString()), el("td", "", v.verifier), el("td", "", v.result));
+  d.appendChild(t);
+}
+
+/* ---------------- 3 verifier ---------------- */
+function mode() { const f = document.querySelector("input[name=vmode]:checked").value === "file"; $("mFile").hidden = !f; $("mJson").hidden = f; }
+const VERDICT = {
+  valid: ["valid", "Authentic, issued and not revoked", "The document matches the credential recorded on the chain."],
+  revoked: ["bad", "Revoked by the issuer", "The document matches, but the issuing institution has revoked it."],
+  hash_mismatch: ["bad", "Not authentic: the document does not match", "It has been altered, or the proof belongs to a different document."],
+  unknown: ["bad", "No such credential on the chain", "This credential id was never issued."],
+  not_final: ["warn", "Recorded, not yet final", "Try again in a few seconds."],
+};
+async function verify() {
+  await busy("bVerify", async () => {
+    let r;
+    if (document.querySelector("input[name=vmode]:checked").value === "file") {
+      let file, proof;
+      try { file = await readFile("vFile"); proof = await readFile("vProof", true); } catch (e) { note("vRes", false, e.message); return; }
+      if (!file || !proof) { note("vRes", false, "Choose the document file and its proof file."); return; }
+      let p; try { p = JSON.parse(proof.data); } catch (e) { note("vRes", false, "The proof file is not valid JSON."); return; }
+      r = await api("POST", "/api/verify/file", {proof: p, file_b64: file.data}, $("vTok").value);
+    } else {
+      let pkg; try { pkg = JSON.parse($("pkg").value); } catch (e) { note("vRes", false, "The package is not valid JSON."); return; }
+      r = await api("POST", "/api/verify", pkg, $("vTok").value);
+    }
+    show("vOut", r);
+    const v = VERDICT[r.result];
+    const d = $("vRes"); d.replaceChildren();
+    if (!v) { note("vRes", false, r.error || "Error"); return; }
+    const box = el("div", "verdict " + v[0], v[1]); box.appendChild(el("small", "", v[2])); d.appendChild(box);
+    const nr = r.node_reply || {}; const dl = el("dl", "facts");
+    const add = (k, val) => { if (val !== undefined && val !== null && val !== "") dl.append(el("dt", "", k), el("dd", "", String(val))); };
+    add("Credential", r.cred_id); add("Answered by", `${nr.node} (chain height ${nr.height})`);
+    add("Issued by", nr.issuer); add("Recorded in block", nr.issued_height); add("Type", nr.ctype);
+    add("Revocation reason", nr.revoke_reason); add("Revoked in block", nr.revoke_height);
+    if (nr.issuer_suspended_at) add("Warning", `issuer key frozen at block ${nr.issuer_suspended_at}`);
+    if (r.uploaded_file_sha256) { add("Uploaded file SHA-256", r.uploaded_file_sha256); add("Same file as in the proof", r.file_matches_proof ? "yes" : "no"); }
+    add("Hash looked up", r.computed_hash);
+    d.appendChild(dl);
+  });
+}
+
+/* ---------------- live network ---------------- */
+let lastTop = null;
+function age(t) { const s = Math.max(0, Date.now() / 1000 - t); return s < 60 ? `${s.toFixed(0)} s` : `${(s / 60).toFixed(0)} min`; }
+async function refresh() {
+  const r = await api("GET", "/api/network");
+  if (!r.nodes) { $("live").textContent = "gateway unreachable"; return; }
+  $("live").textContent = "live";
+  const cm = new Set(r.committee || []);
+  const box = $("nodes"); box.replaceChildren();
+  for (const n of r.nodes) {
+    const c = el("div", "node " + (n.online ? "on" : "off") + (cm.has(n.name) ? " cm" : ""));
+    const st = el("div", "st"); st.append(el("span", "dot"), el("b", "", n.name));
+    c.appendChild(st);
+    c.appendChild(el("div", "", n.online ? `final block ${n.final_height}` : "offline"));
+    if (n.online) c.appendChild(el("div", "", `${n.peers} peers · ${n.mempool} waiting`));
+    if (cm.has(n.name)) c.appendChild(el("span", "tag", "committee member"));
+    box.appendChild(c);
+  }
+  const on = r.nodes.filter(n => n.online).length;
+  const susp = (r.suspended || []).length ? (r.suspended || []).join(", ") : "none";
+  $("netmeta").textContent = `${on} of ${r.nodes.length} nodes online · committee of ${cm.size} (view ${r.view ?? "?"}): ${[...cm].join(", ") || "?"} · suspended: ${susp} · blocks below as seen by ${r.source || "?"}`;
+  const tb = $("blocks"); tb.replaceChildren();
+  for (const b of r.blocks || []) {
+    const tr = el("tr", b.height > (lastTop ?? b.height) ? "fresh" : "");
+    const kinds = Object.entries(b.kinds || {}).map(([k, v]) => `${v} ${k}`).join(", ") || "empty";
+    tr.append(el("td", "num", "#" + b.height), el("td", "", b.proposer), el("td", "num", String(b.txs)), el("td", "", kinds), el("td", "", b.final ? "✓" : "…"), el("td", "num", age(b.time)));
+    tb.appendChild(tr);
+  }
+  if (r.blocks && r.blocks.length) lastTop = r.blocks[0].height;
+  const h = r.nodes.find(n => n.online);
+  $("health").textContent = h ? `Connected: ${on}/${r.nodes.length} nodes online, final block ${Math.max(...r.nodes.filter(n => n.online).map(n => n.final_height))}.` : "No node reachable.";
+}
+refresh(); setInterval(refresh, 2000);
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "description": "Batch2 B2 pos N=10",
+  "family": "B2",
+  "mechanism": "pos",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 90,
+  "timeout": 900,
+  "params": {
+    "slot_time": 2.0,
+    "finality_k": 6,
+    "stake_per_node": 100,
+    "byzantine": {
+      "node-10": "unauthorized"
+    }
+  }
+}

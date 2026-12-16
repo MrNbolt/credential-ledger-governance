@@ -1,0 +1,80 @@
+{
+  "name": "batch1_fp_v2",
+  "order_seed": 20261125,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch1/FP_pow_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pow_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pow_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pos_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pos_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pos_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_dpos_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_dpos_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_dpos_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_poa_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_poa_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_poa_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pbft_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pbft_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_pbft_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batch1/FP_hybrid_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batch1/FP_hybrid_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batch1/FP_hybrid_10n.json",
+      "rep": 3
+    }
+  ],
+  "note": "Rerun of the FP partition family after the dead-peer detection fix (framework/network.py) and the marker-race fix (experiments/run.py). The first FP runs in batch1 are invalid: isolated nodes kept dead outbound connections (Docker network disconnect/connect) and could not resynchronise."
+}

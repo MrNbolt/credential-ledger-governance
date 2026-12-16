@@ -1,0 +1,22 @@
+{
+  "description": "Stage D smoke test: PoW, 4 Docker nodes, 100 submissions. Verifies that containers communicate and reach consistent state. NOT a performance measurement.",
+  "mechanism": "pow",
+  "nodes": 4,
+  "dataset": "dataset/out/n100_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "warmup": 5,
+  "drain_timeout": 240,
+  "timeout": 600,
+  "params": {
+    "initial_difficulty_bits": 20,
+    "target_block_time": 2.0,
+    "retarget_interval": 10,
+    "max_adjust": 4.0,
+    "finality_k": 3,
+    "block_reward": 50,
+    "nonce_batch": 2000
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "description": "BatchJ2 G5 double-sign then reinstatement hybrid C N=10",
+  "family": "G5",
+  "mechanism": "hybrid",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 120,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0,
+    "epoch_blocks": 10,
+    "min_standing": 20,
+    "initial_standing": 50,
+    "byzantine": {
+      "node-05": "double_sign"
+    },
+    "rotation_share": 1,
+    "recovery": true,
+    "t_stall": 60,
+    "dump_chain": true,
+    "gov_script": {
+      "settle_s": 30,
+      "actions": [
+        {
+          "at": 40,
+          "action": "REINSTATE",
+          "target": "node-05",
+          "signer": "voter-regulator-1",
+          "approvers": [
+            "voter-regulator-1",
+            "voter-employers-1",
+            "voter-employers-2"
+          ]
+        }
+      ]
+    }
+  },
+  "variant": "C"
+}

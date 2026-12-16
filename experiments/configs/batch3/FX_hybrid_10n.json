@@ -1,0 +1,34 @@
+{
+  "description": "Batch1 FX hybrid N=10 rate=10",
+  "family": "FX",
+  "mechanism": "hybrid",
+  "nodes": 10,
+  "dataset": "dataset/out/n500_seed1",
+  "rate": 10,
+  "seed": 1,
+  "max_block_txs": 500,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 150,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0,
+    "epoch_blocks": 10,
+    "min_standing": 20,
+    "initial_standing": 50
+  },
+  "fault": {
+    "type": "crash",
+    "targets": [
+      "node-08",
+      "node-09",
+      "node-10"
+    ],
+    "at": 15,
+    "duration": null,
+    "permanent": true
+  },
+  "drain_live_only": true
+}

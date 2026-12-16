@@ -1,0 +1,19 @@
+{
+  "description": "BatchS sustained 300 tx/s about 40 s, pbft, N=10, blocks<=5000",
+  "family": "S",
+  "mechanism": "pbft",
+  "nodes": 10,
+  "dataset": "dataset/out/n12000_seed1",
+  "rate": 300,
+  "seed": 1,
+  "max_block_txs": 5000,
+  "mempool_ttl": 120,
+  "node_cpus": 0.5,
+  "warmup": 10,
+  "drain_timeout": 150,
+  "timeout": 900,
+  "params": {
+    "batch_timeout": 2.0,
+    "view_timeout": 8.0
+  }
+}

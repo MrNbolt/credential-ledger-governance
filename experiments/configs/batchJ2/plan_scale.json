@@ -1,0 +1,187 @@
+{
+  "name": "batchJ2_scale",
+  "order_seed": 20261218,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_6b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_12b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_12b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_12b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_12b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_10n_12b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_10n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_10n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_10n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_10n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_10n_6b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_6b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_12b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_12b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_12b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_12b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_20n_12b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_20n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_20n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_20n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_20n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_20n_6b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_6b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_12b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_12b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_12b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_12b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_GH_40n_12b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_40n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_40n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_40n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_40n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/SCALE_G6_40n_6b.json",
+      "rep": 5
+    }
+  ]
+}

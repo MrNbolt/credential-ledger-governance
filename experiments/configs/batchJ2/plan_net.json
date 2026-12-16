@@ -1,0 +1,247 @@
+{
+  "name": "batchJ2_net",
+  "order_seed": 20261217,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l0_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l0_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l0_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l0_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l0_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l0_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l0_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l0_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l0_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l0_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l1_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l1_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l1_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l1_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d50_l1_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l1_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l1_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l1_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l1_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d50_l1_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l0_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l0_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l0_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l0_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l0_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l0_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l0_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l0_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l0_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l0_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l1_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l1_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l1_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l1_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d100_l1_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l1_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l1_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l1_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l1_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d100_l1_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l0_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l0_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l0_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l0_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l0_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l0_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l0_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l0_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l0_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l0_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l1_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l1_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l1_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l1_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_GH_heavy_d200_l1_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l1_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l1_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l1_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l1_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/NET_G6_control_d200_l1_10n.json",
+      "rep": 5
+    }
+  ]
+}

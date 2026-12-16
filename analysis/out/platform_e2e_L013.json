@@ -1,0 +1,398 @@
+{
+ "passed": 37,
+ "total": 37,
+ "steps": [
+  {
+   "step": "0",
+   "name": "web page served",
+   "expected": "200 and the page title",
+   "passed": true,
+   "evidence": {
+    "status": 200
+   }
+  },
+  {
+   "step": "0b",
+   "name": "gateway reaches a node",
+   "expected": "node status",
+   "passed": true,
+   "evidence": {
+    "node": "node-01",
+    "height": 0,
+    "final_height": 0,
+    "mempool": 0,
+    "peers": 3,
+    "version": "0.5.0-ro3"
+   }
+  },
+  {
+   "step": "1",
+   "name": "institution registered on the chain (REGISTER_ISSUER)",
+   "expected": "200, final",
+   "passed": true,
+   "evidence": {
+    "issuer_id": "INST-21",
+    "name": "Synthetic Institute of Technology",
+    "register_tx": "481c721bc5e496844c06f6ed5d827b07e0cd7d9dc3b503a93d2b472740757e86",
+    "final": true,
+    "height": 1
+   }
+  },
+  {
+   "step": "1n",
+   "name": "an institution cannot register institutions",
+   "expected": "403",
+   "passed": true,
+   "evidence": {
+    "error": "requires role: regulator"
+   }
+  },
+  {
+   "step": "1n2",
+   "name": "registration without a token",
+   "expected": "401",
+   "passed": true,
+   "evidence": {
+    "error": "requires role: regulator"
+   }
+  },
+  {
+   "step": "1a",
+   "name": "student body registers an issuer directly at a node",
+   "expected": "rejected gov_not_regulator",
+   "passed": true,
+   "evidence": {
+    "ok": false,
+    "reason": "gov_not_regulator",
+    "node": "node-01"
+   }
+  },
+  {
+   "step": "1b",
+   "name": "registration without proof of key possession",
+   "expected": "rejected gov_bad_pop",
+   "passed": true,
+   "evidence": {
+    "ok": false,
+    "reason": "gov_bad_pop",
+    "node": "node-01"
+   }
+  },
+  {
+   "step": "S",
+   "name": "synthetic student registered off-chain",
+   "expected": "200",
+   "passed": true,
+   "evidence": {
+    "student_id": "STU-b69540c1b6"
+   }
+  },
+  {
+   "step": "2-5",
+   "name": "credential issued, signed, submitted, final on the chain",
+   "expected": "200, final",
+   "passed": true,
+   "evidence": {
+    "cred_id": "CRED-INST-21-8456857c1825",
+    "doc_hash": "3289c1b9892b066b95e406b9b3fb0227e2a99c0702290334dc035a1899e3eb20",
+    "issue_tx": "7a9b9a9f617a67f39f96b4b497d40725af92e67c2e086568778bb213862f0ad1",
+    "final": true,
+    "height": 3
+   }
+  },
+  {
+   "step": "5b",
+   "name": "another node holds the record; no personal data in it",
+   "expected": "valid, issuer, no name",
+   "passed": true,
+   "evidence": {
+    "result": "valid",
+    "node": "node-04",
+    "height": 3,
+    "final": true,
+    "issuer": "INST-21",
+    "issued_height": 3,
+    "ctype": "degree"
+   }
+  },
+  {
+   "step": "D1",
+   "name": "same award issued twice through the platform",
+   "expected": "409 duplicate",
+   "passed": true,
+   "evidence": {
+    "error": "duplicate: already issued as CRED-INST-21-8456857c1825"
+   }
+  },
+  {
+   "step": "U1",
+   "name": "forged issuance in the institution's name (wrong key)",
+   "expected": "rejected bad_signature",
+   "passed": true,
+   "evidence": {
+    "ok": false,
+    "reason": "bad_signature",
+    "node": "node-02"
+   }
+  },
+  {
+   "step": "U2",
+   "name": "issuance by an unregistered issuer",
+   "expected": "rejected unknown_issuer",
+   "passed": true,
+   "evidence": {
+    "ok": false,
+    "reason": "unknown_issuer",
+    "node": "node-02"
+   }
+  },
+  {
+   "step": "6-7",
+   "name": "verifier checks the package",
+   "expected": "valid",
+   "passed": true,
+   "evidence": {
+    "result": "valid",
+    "node": "node-01",
+    "issuer": "INST-21"
+   }
+  },
+  {
+   "step": "6b",
+   "name": "registered verifier checks the package",
+   "expected": "valid",
+   "passed": true,
+   "evidence": {
+    "result": "valid"
+   }
+  },
+  {
+   "step": "10a",
+   "name": "altered document (grade changed)",
+   "expected": "hash_mismatch",
+   "passed": true,
+   "evidence": {
+    "result": "hash_mismatch"
+   }
+  },
+  {
+   "step": "10b",
+   "name": "wrong salt",
+   "expected": "hash_mismatch",
+   "passed": true,
+   "evidence": {
+    "result": "hash_mismatch"
+   }
+  },
+  {
+   "step": "10c",
+   "name": "credential id that was never issued",
+   "expected": "unknown",
+   "passed": true,
+   "evidence": {
+    "result": "unknown"
+   }
+  },
+  {
+   "step": "10d",
+   "name": "malformed package",
+   "expected": "400",
+   "passed": true,
+   "evidence": {
+    "error": "package needs cred_id, document (object), salt (32 hex characters)"
+   }
+  },
+  {
+   "step": "8n",
+   "name": "another institution tries to revoke it via the platform",
+   "expected": "404",
+   "passed": true,
+   "evidence": {
+    "error": "credential not found for this institution"
+   }
+  },
+  {
+   "step": "8n2",
+   "name": "revocation signed by a key that is not the registered issuer's",
+   "expected": "rejected bad_signature",
+   "passed": true,
+   "evidence": {
+    "ok": false,
+    "reason": "bad_signature",
+    "node": "node-03"
+   }
+  },
+  {
+   "step": "8",
+   "name": "issuer revokes with a reason code",
+   "expected": "200, final",
+   "passed": true,
+   "evidence": {
+    "cred_id": "CRED-INST-21-8456857c1825",
+    "revoke_tx": "4071ad524fdb0a13a328dae1f7bda11652f9c7aa0bb9a0aa5162cae07959dd39",
+    "final": true,
+    "height": 4
+   }
+  },
+  {
+   "step": "9",
+   "name": "verification after revocation",
+   "expected": "revoked, reason error_corrected",
+   "passed": true,
+   "evidence": {
+    "result": "revoked",
+    "revoke_reason": "error_corrected",
+    "revoked_by": "INST-21"
+   }
+  },
+  {
+   "step": "9n",
+   "name": "revoking twice",
+   "expected": "422 already_revoked",
+   "passed": true,
+   "evidence": {
+    "error": "rejected by node-01: already_revoked"
+   }
+  },
+  {
+   "step": "H",
+   "name": "issuer reads the verification history",
+   "expected": "every verification logged, in order",
+   "passed": true,
+   "evidence": [
+    "valid",
+    "valid",
+    "hash_mismatch",
+    "hash_mismatch",
+    "revoked"
+   ]
+  },
+  {
+   "step": "Hn",
+   "name": "another institution cannot read it",
+   "expected": "404",
+   "passed": true,
+   "evidence": {
+    "error": "credential not found for this institution"
+   }
+  },
+  {
+   "step": "Hn2",
+   "name": "a verifier cannot read it",
+   "expected": "403",
+   "passed": true,
+   "evidence": {
+    "error": "requires role: institution or regulator"
+   }
+  },
+  {
+   "step": "F1",
+   "name": "credential issued for an uploaded file",
+   "expected": "200, final, file hash recorded",
+   "passed": true,
+   "evidence": {
+    "cred_id": "CRED-INST-21-28c00d1d32a9",
+    "final": true,
+    "height": 5,
+    "file": {
+     "name": "cert.pdf",
+     "bytes": 125,
+     "sha256": "00f3cac3d206a850ab95dbd2068bc6e5d0c99e8a646c5220dd5bcb6054019687"
+    }
+   }
+  },
+  {
+   "step": "F1b",
+   "name": "issuer keeps the file off-chain; it is not in any node's data",
+   "expected": "file in gateway folder; node reply has no file name",
+   "passed": true,
+   "evidence": {
+    "stored": true
+   }
+  },
+  {
+   "step": "F2",
+   "name": "verifier uploads the original file and the proof",
+   "expected": "valid, same file",
+   "passed": true,
+   "evidence": {
+    "result": "valid",
+    "node": "node-01"
+   }
+  },
+  {
+   "step": "F3",
+   "name": "edited file (grade changed) with the genuine proof",
+   "expected": "hash_mismatch",
+   "passed": true,
+   "evidence": {
+    "result": "hash_mismatch"
+   }
+  },
+  {
+   "step": "F4",
+   "name": "edited file with the proof edited to match it",
+   "expected": "hash_mismatch",
+   "passed": true,
+   "evidence": {
+    "result": "hash_mismatch"
+   }
+  },
+  {
+   "step": "F5",
+   "name": "original file, proof with another holder name",
+   "expected": "hash_mismatch",
+   "passed": true,
+   "evidence": {
+    "result": "hash_mismatch"
+   }
+  },
+  {
+   "step": "F6",
+   "name": "file check with the proof of a record-only credential",
+   "expected": "400",
+   "passed": true,
+   "evidence": {
+    "error": "this proof is for a credential without a file: use the package (JSON) verification"
+   }
+  },
+  {
+   "step": "F7",
+   "name": "file larger than 8 MB",
+   "expected": "400",
+   "passed": true,
+   "evidence": {
+    "error": "file must be 1 byte to 8 MB"
+   }
+  },
+  {
+   "step": "F8",
+   "name": "original file after revocation",
+   "expected": "revoked, reason misconduct",
+   "passed": true,
+   "evidence": {
+    "result": "revoked"
+   }
+  },
+  {
+   "step": "N1",
+   "name": "network view: every node online, committee and recent blocks reported",
+   "expected": "all online, committee non-empty, blocks listed",
+   "passed": true,
+   "evidence": {
+    "online": 4,
+    "committee": [
+     "node-01",
+     "node-02",
+     "node-03",
+     "node-04"
+    ],
+    "recent_kinds": [
+     "GOV",
+     "ISSUE",
+     "REVOKE"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "@context": [
+  "https://www.w3.org/ns/credentials/v2",
+  "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+ ],
+ "id": "https://ledger.example/credentials/CRED-1-000022",
+ "type": [
+  "VerifiableCredential",
+  "OpenBadgeCredential"
+ ],
+ "issuer": {
+  "id": "https://ledger.example/issuers/INST-01",
+  "type": [
+   "Profile"
+  ],
+  "name": "INST-01 (synthetic test institution)"
+ },
+ "validFrom": "2026-06-30T00:00:00Z",
+ "name": "Bachelor of Technology (synthetic)",
+ "credentialSubject": {
+  "type": [
+   "AchievementSubject"
+  ],
+  "identifier": [
+   {
+    "type": "IdentityObject",
+    "identityHash": "sha256$43d6d909973587fef58a2f00efc554fd415366a552712ba29ac7b82c8255e0f5",
+    "identityType": "identifier",
+    "hashed": true,
+    "salt": "synthetic"
+   }
+  ],
+  "achievement": {
+   "id": "https://ledger.example/achievements/btech",
+   "type": [
+    "Achievement"
+   ],
+   "name": "Bachelor of Technology",
+   "description": "Synthetic degree for testing.",
+   "criteria": {
+    "narrative": "Completion of the programme (synthetic)."
+   },
+   "achievementType": "BachelorDegree"
+  }
+ },
+ "evidence": [
+  {
+   "type": [
+    "Evidence"
+   ],
+   "id": "https://ledger.example/ledger/credentials/CRED-1-000022",
+   "description": "Ledger record CRED-1-000022, document hash 3f3f0f347149c25e..."
+  }
+ ],
+ "credentialStatus": {
+  "id": "https://ledger.example/status/INST-01/revocation#3",
+  "type": "BitstringStatusListEntry",
+  "statusPurpose": "revocation",
+  "statusListIndex": "3",
+  "statusListCredential": "https://ledger.example/status/INST-01/revocation"
+ },
+ "proof": {
+  "type": "DataIntegrityProof",
+  "created": "2026-12-15T06:10:33Z",
+  "verificationMethod": "https://ledger.example/issuers/INST-01#key-1",
+  "cryptosuite": "eddsa-rdfc-2022",
+  "proofPurpose": "assertionMethod",
+  "proofValue": "z2hmdfBB24EUGvdkcrJx7wD7rwJDLCFUWxRT9jtteUjvxoR6cBDhFGfnqzp8zbZFJrPr8PfiN2itjkr7tqMifA18H"
+ }
+}

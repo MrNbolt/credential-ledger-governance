@@ -1,0 +1,367 @@
+{
+  "name": "batchJ2_core",
+  "order_seed": 20261216,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/G1_accredit_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/G2_deaccredit_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/G3_withdraw_successor_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/G4_suspend_reinstate_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/G5_doublesign_reinstate_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 11
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 12
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 13
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 14
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 15
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 16
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 17
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 18
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 19
+    },
+    {
+      "config": "experiments/configs/batchJ2/G6_control_hybridC_10n.json",
+      "rep": 20
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 1
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 2
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 3
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 4
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 5
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 6
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 7
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 8
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 9
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 10
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 11
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 12
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 13
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 14
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 15
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 16
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 17
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 18
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 19
+    },
+    {
+      "config": "experiments/configs/batchJ2/GH_heavy_hybridC_10n_6b.json",
+      "rep": 20
+    }
+  ]
+}

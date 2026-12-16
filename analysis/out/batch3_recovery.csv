@@ -1,0 +1,53 @@
+run_id,family,label,rep,description,certificates,stall_events,stall_to_certificate_s,certificate_to_final_s,first_certificate,committee_changes,distinct_members,suspended,recoveries_on_chain,reference_node
+20261124-004916_hybrid_10n_500tx_r1,B1,hybrid_c,1,Batch2 B1 hybrid C N=10,0,0,,,,2,9,node-05:double_sign:p,0,node-01
+20261124-012154_hybrid_10n_500tx_r2,B1,hybrid_c,2,Batch2 B1 hybrid C N=10,0,0,,,,2,9,node-05:double_sign:p,0,node-01
+20261124-003504_hybrid_10n_500tx_r3,B1,hybrid_c,3,Batch2 B1 hybrid C N=10,0,0,,,,2,9,node-05:double_sign:p,0,node-01
+20261123-235405_hybrid_10n_500tx_r1,B2,hybrid_c,1,Batch2 B2 hybrid C N=10,0,0,,,,2,5,,0,node-01
+20261124-012711_hybrid_10n_500tx_r2,B2,hybrid_c,2,Batch2 B2 hybrid C N=10,0,0,,,,2,5,,0,node-01
+20261124-004129_hybrid_10n_500tx_r3,B2,hybrid_c,3,Batch2 B2 hybrid C N=10,0,0,,,,2,5,,0,node-01
+20261124-002706_hybrid_10n_500tx_r1,B3,hybrid_c,1,Batch2 B3 hybrid C N=10,2,2,61.99191904067993,,"height=11;remove=node-02,node-03,node-07;add=node-01,node-06,node-09;view=1;signers=voter-regulator-1",1,10,,0,node-01
+20261124-011903_hybrid_10n_500tx_r1,B3,hybrid_c,1,Batch2 B3 hybrid C N=10,1,1,61.93392491340637,0.06136608123779297,"height=11;remove=node-02,node-03,node-07;add=node-01,node-06,node-09;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1",2,10,,1,node-01
+20261124-012307_hybrid_10n_500tx_r1,B3,hybrid_c,1,Batch2 B3 hybrid C N=10,0,0,,,,2,8,,0,node-01
+20261123-235519_hybrid_10n_500tx_r2,B3,hybrid_c,2,Batch2 B3 hybrid C N=10,1,1,61.891883850097656,0.04187202453613281,"height=11;remove=node-02,node-03,node-07;add=node-01,node-06,node-09;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1",2,10,,1,node-01
+20261124-001053_hybrid_10n_500tx_r2,B3,hybrid_c,2,Batch2 B3 hybrid C N=10,2,2,61.94601893424988,,"height=11;remove=node-02,node-03,node-07;add=node-01,node-06,node-09;view=1;signers=voter-regulator-1",1,10,,0,node-01
+20261124-001928_hybrid_10n_500tx_r2,B3,hybrid_c,2,Batch2 B3 hybrid C N=10,0,0,,,,2,8,,0,node-01
+20261124-000242_hybrid_10n_500tx_r3,B3,hybrid_c,3,Batch2 B3 hybrid C N=10,2,2,61.905811071395874,,"height=11;remove=node-02,node-03,node-07;add=node-01,node-06,node-09;view=1;signers=voter-regulator-1",1,10,,0,node-01
+20261124-004356_hybrid_10n_500tx_r3,B3,hybrid_c,3,Batch2 B3 hybrid C N=10,1,1,61.89581513404846,0.05694985389709473,"height=11;remove=node-02,node-03,node-07;add=node-01,node-06,node-09;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1",2,10,,1,node-01
+20261124-012558_hybrid_10n_500tx_r3,B3,hybrid_c,3,Batch2 B3 hybrid C N=10,0,0,,,,2,8,,0,node-01
+20261124-010457_hybrid_4n_500tx_r1,FC,hybrid_c,1,Batch1 FC hybrid C N=4 rate=10,0,0,,,,1,4,,0,node-01
+20261124-011633_hybrid_4n_500tx_r2,FC,hybrid_c,2,Batch1 FC hybrid C N=4 rate=10,0,0,,,,1,4,,0,node-01
+20261124-012825_hybrid_4n_500tx_r3,FC,hybrid_c,3,Batch1 FC hybrid C N=4 rate=10,0,0,,,,1,4,,0,node-01
+20261124-005142_hybrid_10n_500tx_r1,FP,hybrid_c,1,Batch1 FP hybrid C N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261124-001815_hybrid_10n_500tx_r2,FP,hybrid_c,2,Batch1 FP hybrid C N=10 rate=10,0,0,,,,1,8,,0,node-01
+20261124-004242_hybrid_10n_500tx_r3,FP,hybrid_c,3,Batch1 FP hybrid C N=10 rate=10,0,0,,,,1,8,,0,node-01
+20261124-005945_hybrid_10n_500tx_r1,FPL,hybrid,1,Batch1 FPL hybrid N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261124-002041_hybrid_10n_500tx_r2,FPL,hybrid,2,Batch1 FPL hybrid N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261124-003617_hybrid_10n_500tx_r3,FPL,hybrid,3,Batch1 FPL hybrid N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261124-011348_hybrid_10n_500tx_r1,FPL,hybrid_c,1,Batch1 FPL hybrid C N=10 rate=10,1,1,71.00034713745117,0.04532790184020996,"height=9;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261123-235728_hybrid_10n_500tx_r2,FPL,hybrid_c,2,Batch1 FPL hybrid C N=10 rate=10,1,1,70.98057508468628,0.03943490982055664,"height=9;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261124-003219_hybrid_10n_500tx_r3,FPL,hybrid_c,3,Batch1 FPL hybrid C N=10 rate=10,1,1,70.92152500152588,0.05782604217529297,"height=9;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261124-010854_hybrid_10n_500tx_r1,FX,hybrid,1,Batch1 FX hybrid N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261124-005452_hybrid_10n_500tx_r2,FX,hybrid,2,Batch1 FX hybrid N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261124-004535_hybrid_10n_500tx_r3,FX,hybrid,3,Batch1 FX hybrid N=10 rate=10,0,0,,,,0,7,,0,node-01
+20261123-235025_hybrid_10n_500tx_r1,FX,hybrid_c,1,Batch1 FX hybrid C N=10 rate=10,1,1,61.90550494194031,0.042095184326171875,"height=9;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261124-010716_hybrid_10n_500tx_r1,FX,hybrid_c,1,Batch1 FX hybrid C N=10 rate=10,1,1,61.95933485031128,0.04315519332885742,"height=9;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261124-000756_hybrid_10n_500tx_r2,FX,hybrid_c,2,Batch1 FX hybrid C N=10 rate=10,1,1,61.96823000907898,0.05753207206726074,"height=9;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261124-001606_hybrid_10n_500tx_r3,FX,hybrid_c,3,Batch1 FX hybrid C N=10 rate=10,1,1,61.982691049575806,0.057836055755615234,"height=10;remove=node-08,node-09,node-10;add=node-03,node-07,node-02;view=1;signers=voter-employers-1,voter-employers-2,voter-regulator-1,voter-students-1,voter-students-2,voter-students-3",1,10,,1,node-01
+20261124-011235_hybrid_10n_500tx_r1,P1,hybrid_c,1,Batch1 P1 hybrid C N=10 rate=10,0,0,,,,2,8,,0,node-01
+20261124-000128_hybrid_10n_500tx_r2,P1,hybrid_c,2,Batch1 P1 hybrid C N=10 rate=10,0,0,,,,2,8,,0,node-01
+20261124-005832_hybrid_10n_500tx_r3,P1,hybrid_c,3,Batch1 P1 hybrid C N=10 rate=10,0,0,,,,2,8,,0,node-01
+20261124-000935_hybrid_20n_500tx_r1,P1,hybrid_c,1,Batch1 P1 hybrid C N=20 rate=10,0,0,,,,2,14,,0,node-01
+20261124-011744_hybrid_20n_500tx_r2,P1,hybrid_c,2,Batch1 P1 hybrid C N=20 rate=10,0,0,,,,2,14,,0,node-01
+20261124-005333_hybrid_20n_500tx_r3,P1,hybrid_c,3,Batch1 P1 hybrid C N=20 rate=10,0,0,,,,2,14,,0,node-01
+20261124-012935_hybrid_4n_500tx_r1,P1,hybrid_c,1,Batch1 P1 hybrid C N=4 rate=10,0,0,,,,0,4,,0,node-01
+20261124-010607_hybrid_4n_500tx_r2,P1,hybrid_c,2,Batch1 P1 hybrid C N=4 rate=10,0,0,,,,0,4,,0,node-01
+20261124-012420_hybrid_4n_500tx_r3,P1,hybrid_c,3,Batch1 P1 hybrid C N=4 rate=10,0,0,,,,0,4,,0,node-01
+20261124-000014_hybrid_10n_1000tx_r1,P2,hybrid_c,1,Batch1 P2 hybrid C N=10 rate=20,0,0,,,,2,8,,0,node-01
+20261124-005029_hybrid_10n_1000tx_r2,P2,hybrid_c,2,Batch1 P2 hybrid C N=10 rate=20,0,0,,,,2,8,,0,node-01
+20261124-012041_hybrid_10n_1000tx_r3,P2,hybrid_c,3,Batch1 P2 hybrid C N=10 rate=20,0,0,,,,2,8,,0,node-01
+20261124-012530_hybrid_10n_1000tx_r1,P2,hybrid_c,1,Batch1 P2 hybrid C N=10 rate=200,0,0,,,,0,7,,0,node-01
+20261124-001746_hybrid_10n_1000tx_r2,P2,hybrid_c,2,Batch1 P2 hybrid C N=10 rate=200,0,0,,,,0,7,,0,node-01
+20261123-235658_hybrid_10n_1000tx_r3,P2,hybrid_c,3,Batch1 P2 hybrid C N=10 rate=200,0,0,,,,0,7,,0,node-01
+20261124-002555_hybrid_10n_1000tx_r1,P2,hybrid_c,1,Batch1 P2 hybrid C N=10 rate=80,0,0,,,,0,7,,0,node-01
+20261124-005258_hybrid_10n_1000tx_r2,P2,hybrid_c,2,Batch1 P2 hybrid C N=10 rate=80,0,0,,,,0,7,,0,node-01
+20261124-002631_hybrid_10n_1000tx_r3,P2,hybrid_c,3,Batch1 P2 hybrid C N=10 rate=80,0,0,,,,0,7,,0,node-01

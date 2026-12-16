@@ -1,0 +1,26 @@
+{
+ "groups": {
+  "students": 6,
+  "employers": 4,
+  "regulator": 2
+ },
+ "bodies": 12,
+ "coalitions": 4095,
+ "accepted": 1850,
+ "accepted_without_regulator": 0,
+ "disagreements_with_oracle": 0,
+ "minimal_accepted": 475,
+ "minimal_sizes": {
+  "5": 100,
+  "6": 147,
+  "7": 228
+ },
+ "smallest_accepted_coalition_size": 5,
+ "max_rejected_weight_with_regulator": "1/2",
+ "max_weight_without_regulator": "2/3",
+ "reasons": {
+  "gov_insufficient_weight": 1222,
+  "gov_no_regulator_approval": 1023,
+  "ok": 1850
+ }
+}

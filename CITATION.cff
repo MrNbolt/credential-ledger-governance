@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+title: "credential-ledger-governance: governance protocol and test bed for multi-institution academic credential ledgers"
+authors:
+  - family-names: Kazi
+    given-names: Naufil
+    affiliation: "Amity University Maharashtra"
+  - family-names: Parasar
+    given-names: Deepa
+    affiliation: "Amity University Maharashtra"
+repository-code: "https://github.com/MrNbolt/credential-ledger-governance"
+license: MIT

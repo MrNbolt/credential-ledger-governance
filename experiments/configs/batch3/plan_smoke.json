@@ -1,0 +1,11 @@
+{
+  "name": "batch3_smoke",
+  "order_seed": 1,
+  "min_free_gb": 10,
+  "runs": [
+    {
+      "config": "experiments/configs/batch3/FX_hybridC_10n.json",
+      "rep": 1
+    }
+  ]
+}
